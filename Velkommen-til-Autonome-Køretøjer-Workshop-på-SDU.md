@@ -1,4 +1,5 @@
-## Teoretisk og praktisk workshop om Autonome køretøjer for gymnasieklasser. Ingeniørstuderende fra SDU står for undervisningen og de har selv udstyret med
+**Teoretisk og praktisk workshop om Autonome køretøjer for gymnasieklasser. Ingeniørstuderende fra SDU står for undervisningen og de har selv udstyret med**
+
 
 ![Expo](https://www.sdu.dk/-/media/images/om_sdu/fakulteterne/teknik/brobygning/expo5+(002).jpg?h=330&iar=0&w=770&hash=E747D15AE981357374AA8BD73D663133)
 
