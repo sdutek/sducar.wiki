@@ -1,4 +1,4 @@
-# Velkommen til Autonome Køretøjer Workshop
+Autonome Køretøjer Workshop Wiki
 
 **Teoretisk og praktisk workshop om Autonome køretøjer for gymnasieklasser. Ingeniørstuderende fra SDU står for undervisningen og de har selv udstyret med**
 
