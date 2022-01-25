@@ -37,15 +37,14 @@ Ting der skal tages med:
 # Software benyttet
 Workshoppen Selvkørernde bil bruger SDU Car biblioteket som kan findes her:
 
-`Library til SDU Car findes heruder:
-https://github.com/sdutek/sducar
-Skal der tilføjes nye funktioner, eller laves ændringer i library
-skal man bruge følgende vejledning:
-https://github.com/arduino/library-registry/blob/main/FAQ.md
-(Du skal have adgang til repo'et af Lise først)
-Det samme gælder hvis du ønsker at lave ændringer i denne dokumentation.`
+* Library til SDU Car findes heruder:
+* * https://github.com/sdutek/sducar
+* Skal der tilføjes nye funktioner, eller laves ændringer i library skal man bruge følgende vejledning:
+* * https://github.com/arduino/library-registry/blob/main/FAQ.md
+* * Du skal have adgang til repo'et af Lise først
+* Det skal også have adgang hvis du du ønsker at lave ændringer i denne dokumentation.
 
 # Protokol ved fejl og mangler
 Da der er mange forskellige ambassadører kan det være svært at holde styr på hvad der er i orden og hvad der ikke er i orden hvis ikke alle hjælper med at holde styr på tingene, derfor har vi indført et system der sikrer at alle ved hvad der skal ske hvis noget er i stykker:
 
-Er en bil derfor i stykker eller stopper med at virke skal du orientere ansvarlige for workshoppen via email straks (så du ikke glemmer det). Markér bilen med en "BROKEN/DO NOT USE" mærkat, og lad den blive hjemme. Herefter vil ansvarlige sørge for at blive bliver repereret så den igen kan komme med på workshop.
+Er en bil derfor i stykker eller stopper med at virke skal du straks oprette en ticket på bilen under Drift & Vedligeholdelse i Teams (Så du ikke glemmer det). Markér bilen med en "BROKEN/DO NOT USE" mærkat, og lad den blive hjemme. Herefter vil ansvarlige for workshoppen sørge for at bilen bliver repereret så den igen kan komme med på workshop.
