@@ -37,14 +37,13 @@ Ting der skal tages med:
 # Software benyttet
 Workshoppen Selvkørernde bil bruger SDU Car biblioteket som kan findes her:
 
-`Library til SDU Car findes heruder:`
-`https://github.com/sdutek/sducar`
-``
-`Skal der tilføjes nye funktioner, eller laves ændringer i library`
-`skal man bruge følgende vejledning:`
-`https://github.com/arduino/library-registry/blob/main/FAQ.md`
-`(Du skal have adgang til repo'et af Lise først)`
-`Det samme gælder hvis du ønsker at lave ændringer i denne dokumentation.`
+`Library til SDU Car findes heruder:
+https://github.com/sdutek/sducar
+Skal der tilføjes nye funktioner, eller laves ændringer i library
+skal man bruge følgende vejledning:
+https://github.com/arduino/library-registry/blob/main/FAQ.md
+(Du skal have adgang til repo'et af Lise først)
+Det samme gælder hvis du ønsker at lave ændringer i denne dokumentation.`
 
 # Protokol ved fejl og mangler
 Da der er mange forskellige ambassadører kan det være svært at holde styr på hvad der er i orden og hvad der ikke er i orden hvis ikke alle hjælper med at holde styr på tingene, derfor har vi indført et system der sikrer at alle ved hvad der skal ske hvis noget er i stykker:
