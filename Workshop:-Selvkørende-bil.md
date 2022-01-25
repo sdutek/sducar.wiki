@@ -1,3 +1,5 @@
+**Denne side er er instruktion til nye ambassadører som skal læres op i workshoppen**
+
 # Formål
 At introducere de grundlæggende principper og aspekter for autonome køretøjer samt snakke om etikken bag.
 Lære dem at kode barsele ting i Arduino's IDE. 
