@@ -15,7 +15,7 @@ Efter disse diskussioner dykker vi ned i den teori omkring styringer, sensorer o
 
 Se vores video om modulet her:
 
-[![Line Follower Video]({https://raw.githubusercontent.com/sdutek/sducar_files/main/AB_work_1.jpg})]({https://youtu.be/Igj6R2RTJLU} "Line Follower Video")
+[![Line Follower Video]({https://raw.githubusercontent.com/sdutek/sducar_files/main/AB_work_1.jpg})]({https://www.youtube.com/watch?v=Igj6R2RTJLU} "Line Follower Video")
 
 #### Forudsætninger for modulet
 Eleverne skal gå på en naturfaglig eller teknisk linje samt have interesse for teknologi. 
