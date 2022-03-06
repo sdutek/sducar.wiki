@@ -12,8 +12,10 @@ Denne workshop er bygget op i forskellige faglige moduler, der giver jer, som un
 ### Line Follower (3-4 timer inkl. pauser)
 Selvkørende bil er den primære workshop og vi anbefaler som udgangspunkt altid at dette modul bliver valgt. I denne workshop vil vi snakke med eleverne om hvad selvkørende biler er. Vi vil komme ind på forskellige emner, fx etikken bag de selvkørende biler, og hvilke beslutninger selvkørende biler skal tage: Er det dem der sidder i bilen, eller fodgængerne der skal komme til skade?
 Efter disse diskussioner dykker vi ned i den teori omkring styringer, sensorer og programmering, her vil eleverne få alt den viden de skal bruge til at kunne programmere en af vores biler. Efter teorien der varer ca. 2x45 minutter vil eleverne blive delt op i mindre grupper, og hver gruppe vil få udleveret en af vores biler. De vil herefter få udleveret nogle opgaver som guider dem til at programmere bilerne til at kunne følge en linje på gulvet. Vi vil undervejs sikre os at alle er med, og får succesoplevelser!
+
 Se vores video om modulet her:
-![Autonomous Vehicles Workshop](https://raw.githubusercontent.com/sdutek/sducar_files/main/AB_work_1.jpg)
+
+[![Line Follower Video]({https://raw.githubusercontent.com/sdutek/sducar_files/main/AB_work_1.jpg})]({https://youtu.be/Igj6R2RTJLU} "Line Follower Video")
 
 #### Forudsætninger for modulet
 Eleverne skal gå på en naturfaglig eller teknisk linje samt have interesse for teknologi. 
